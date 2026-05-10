@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://db2ib80j1eu18"]
+
+[ext_resource type="Script" uid="uid://5r60hcgyisur" path="res://scripts/card.gd" id="1_6u4wf"]
+[ext_resource type="Texture2D" uid="uid://dtfgwa0rq6e3l" path="res://assets/images/card_back.png" id="2_ktuci"]
+
+[node name="Node2D" type="Node2D" unique_id=667876496]
+script = ExtResource("1_6u4wf")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1559612475]
+texture = ExtResource("2_ktuci")
+
+[node name="Button" type="Button" parent="." unique_id=763211305]
+offset_left = -140.0
+offset_top = -102.0
+offset_right = 139.0
+offset_bottom = 103.0
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

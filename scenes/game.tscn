@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://blafv8isvrp76"]
+
+[ext_resource type="Script" uid="uid://cml2fcf4xvmw6" path="res://scripts/game.gd" id="1_uwrxv"]
+[ext_resource type="Texture2D" uid="uid://bqqat4bnyid8r" path="res://assets/images/confetti/frame_000_delay-0.04s.png" id="2_lbhrr"]
+[ext_resource type="Texture2D" uid="uid://cmksqfaqgidh1" path="res://assets/images/confetti/frame_001_delay-0.04s.png" id="3_iywne"]
+[ext_resource type="Texture2D" uid="uid://wbh8at1q8jtj" path="res://assets/images/confetti/frame_002_delay-0.04s.png" id="4_p57ef"]
+
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_u5sy4"]
+frames = 3
+speed_scale = 0.3
+frame_0/texture = ExtResource("2_lbhrr")
+frame_0/duration = 0.3
+frame_1/texture = ExtResource("3_iywne")
+frame_1/duration = 0.3
+frame_2/texture = ExtResource("4_p57ef")
+frame_2/duration = 0.3
+
+[node name="Node2D" type="Node2D" unique_id=542133198]
+script = ExtResource("1_uwrxv")
+
+[node name="confetti" type="Sprite2D" parent="." unique_id=1378527201]
+visible = false
+position = Vector2(642, 359.50003)
+scale = Vector2(1.8119657, 1.65367)
+texture = SubResource("AnimatedTexture_u5sy4")
+
+[node name="board" type="Node2D" parent="." unique_id=1116203468]
